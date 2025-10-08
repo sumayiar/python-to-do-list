@@ -1,6 +1,7 @@
-# todo.py
+#Create an array to store the anticipated tasks.
 tasks = []
 
+#Build a function to check the status of the tasks array.
 def show_tasks():
     if not tasks:
         print("Your to-do list is empty!")
